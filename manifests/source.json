@@ -1,0 +1,12 @@
+{
+  "archiveDate": "2026-12-01",
+  "sourceRevision": "50a6dbd2513765495a8cfa8b917182f873d6f392",
+  "publishedSite": "https://p8c660ytcl.feishuapp.com/app/app_17h4cx30bjc",
+  "snapshotMethod": "Git archive of tracked files only; no original Git history or untracked experiments.",
+  "portableChanges": [
+    "Replace platform storage URLs with local media paths.",
+    "Remove platform-only React entry script.",
+    "Preserve presentation HTML, CSS, animations and native JS modules."
+  ],
+  "textLineEndings": "Text files normalized to LF for stable Git and archive checksums."
+}

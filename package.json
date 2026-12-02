@@ -1,0 +1,15 @@
+{
+  "name": "newmat-smartlab-website",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "NEWMAT SmartLab bilingual website and complete local assets",
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "verify": "node scripts/verify.mjs",
+    "sync": "node scripts/sync-portable.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

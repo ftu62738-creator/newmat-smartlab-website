@@ -1,0 +1,139 @@
+/* Material cinema: two forms, three interfaces, one continuous exhibition. */
+.material-cinema{--cinema-gutter:clamp(24px,5.2vw,100px);position:relative;background:#10191d;color:#edf0ed;padding:0;overflow:clip;isolation:isolate;scroll-margin-top:0}
+.cinema-masks{position:absolute;pointer-events:none}
+.material-chapter-head{display:flex;align-items:flex-end;justify-content:space-between;gap:40px;padding:80px var(--cinema-gutter) 57px}
+.material-chapter-head h2{margin:0;font-size:clamp(36px,4.4vw,76px);line-height:1.23;font-weight:350;letter-spacing:-.05em;color:#eff1eb}
+.material-chapter-head h2 span{color:#b6c4c7}
+.material-chapter-head>p{font-size:clamp(14px,1vw,17px);line-height:1.85;color:#aebfc3;margin:0 0 7px;max-width:30em}
+.material-cinema .atlas-forms{position:relative;height:clamp(430px,42vw,650px);background:#080e13;isolation:isolate}
+.material-cinema .atlas-form{position:absolute;top:0;bottom:0;width:55%;height:100%;margin:0;isolation:isolate}
+.material-cinema .atlas-resin{left:0;z-index:2;clip-path:url(#resinCut)}
+.material-cinema .atlas-membrane{right:0;z-index:1;clip-path:url(#membraneCut);scroll-margin-top:0}
+.material-cinema .atlas-film,.material-cinema #resinMedia,.material-cinema #membraneMedia,.material-cinema .application-media{position:absolute;inset:0;width:100%;height:100%;padding:0;margin:0;min-height:0;max-height:none;aspect-ratio:auto;overflow:hidden;border:0;outline:0;background:#080e13;transform:none}
+.material-cinema .atlas-film>img,.material-cinema .atlas-film>video,.material-cinema #membraneMedia>img,.material-cinema #membraneMedia>video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;transform:scale(var(--image-scale,1));transition:transform 1.65s cubic-bezier(.2,.7,.2,1),opacity .6s}
+.material-cinema #resinMedia>img,.material-cinema #resinMedia>video{object-position:24% 50%}
+.material-cinema #membraneMedia>img,.material-cinema #membraneMedia>video{object-fit:cover;object-position:right 44%;padding:0}
+.material-cinema #membraneMedia{cursor:pointer}
+.material-cinema #membraneMedia:focus-visible{outline:2px solid #b7d5df;outline-offset:-6px}
+.material-cinema .atlas-film>video{opacity:0}
+.material-cinema .atlas-film.video-ready>video,.material-cinema .video-ready>.atlas-film>video{opacity:1}
+.material-cinema #materialCanvas{position:absolute;inset:0;width:100%;height:100%;opacity:0;pointer-events:none;transition:opacity .5s}
+.material-cinema #membraneMedia.is-interactive.scene-ready>canvas{opacity:1;pointer-events:auto}
+.material-cinema #membraneMedia.is-interactive.scene-ready>video,.material-cinema #membraneMedia.is-interactive.scene-ready>img{opacity:0}
+.material-cinema .atlas-caption{position:absolute;z-index:4;left:var(--cinema-gutter);right:30px;bottom:34px;margin:0;padding:0;color:#f1f2ed;pointer-events:none}
+.material-cinema .atlas-caption h3{margin:0;font-size:clamp(23px,2vw,32px);line-height:1.4;font-weight:450;letter-spacing:-.03em}
+.material-cinema .atlas-caption p{margin:8px 0 0;font-size:clamp(13px,1vw,16px);line-height:1.8;color:inherit;opacity:.78;max-width:33em}
+.material-cinema .atlas-resin .atlas-caption{color:#142327;bottom:34px}
+.material-cinema .atlas-membrane .atlas-caption{left:14%;bottom:34px}
+.material-cinema .atlas-membrane:after{content:"";position:absolute;inset:0;z-index:3;pointer-events:none;background:linear-gradient(180deg,#07121b66,transparent 30%),linear-gradient(0deg,#07121bb3,transparent 43%)}
+.material-cinema .atlas-resin:after{content:"";position:absolute;inset:0;z-index:3;pointer-events:none;background:linear-gradient(0deg,rgba(231,225,208,.9),rgba(231,225,208,.2) 30%,transparent 48%)}
+.material-bridge{display:flex;justify-content:space-between;align-items:center;gap:30px;padding:36px var(--cinema-gutter);border-top:1px solid #a6b8bc1b;border-bottom:1px solid #a6b8bc1b}
+.material-bridge h2{font-size:clamp(21px,2vw,30px);line-height:1.5;font-weight:400;letter-spacing:-.03em;margin:0;color:#e6ece8}
+.material-bridge>p{margin:0;color:#96aab0;font-size:14px;letter-spacing:.1em;white-space:nowrap}
+.material-cinema .atlas-applications{position:relative;height:clamp(440px,40vw,760px);background:#172026;isolation:isolate;scroll-margin-top:0}
+.material-cinema .application-scene,.material-cinema #contactMedia,.material-cinema #coatingMedia,.material-cinema #laminationMedia{position:absolute;inset:auto;display:block;min-height:0;max-height:none;aspect-ratio:auto;padding:0;margin:0;overflow:hidden;background:#bfbcb6;transform:none;isolation:isolate;border:0;transition:width 1.5s cubic-bezier(.16,1,.3,1),transform 1.5s cubic-bezier(.16,1,.3,1),opacity 1.2s}
+.material-cinema #contactMedia{left:0;top:0;width:64%;height:100%;border-right:3px solid #172026}
+.material-cinema #coatingMedia{right:0;top:0;width:36%;height:50%;border-bottom:3px solid #172026}
+.material-cinema #laminationMedia{right:0;bottom:0;width:36%;height:50%}
+.material-cinema .application-scene:after{content:"";position:absolute;inset:0;z-index:3;pointer-events:none;background:linear-gradient(20deg,rgba(233,231,224,.65),rgba(233,231,224,.12) 40%,transparent 57%);opacity:1}
+.material-cinema .application-scene .atlas-caption{color:#142327;left:28px;right:24px;bottom:20px}
+.material-cinema #contactMedia .atlas-caption{left:var(--cinema-gutter);bottom:34px}
+.material-cinema #coatingMedia .atlas-caption h3,.material-cinema #laminationMedia .atlas-caption h3{font-size:clamp(20px,1.55vw,27px)}
+.material-cinema #coatingMedia .atlas-caption p,.material-cinema #laminationMedia .atlas-caption p{font-size:clamp(14px,.9vw,15px);margin-top:4px;max-width:22em}
+.material-cinema #contactMedia .atlas-film>img,.material-cinema #contactMedia .atlas-film>video{object-position:50% 43%}
+.material-cinema #coatingMedia .atlas-film>img,.material-cinema #coatingMedia .atlas-film>video{object-position:50% 44%}
+.material-cinema #laminationMedia .atlas-film>img,.material-cinema #laminationMedia .atlas-film>video{object-position:50% 41%}
+/* Reveals happen once; the films then remain stable and loop naturally. */
+.material-cinema.cinema-ready .atlas-forms:not(.act-open) .atlas-membrane{transform:translateX(9%);opacity:0}
+.material-cinema .atlas-membrane{transition:transform 1.6s cubic-bezier(.16,1,.3,1),opacity 1.3s}
+.material-cinema.cinema-ready .atlas-forms:not(.act-open){--image-scale:1.08}
+.material-cinema.cinema-ready .atlas-applications:not(.act-open) #contactMedia{width:68%;--image-scale:1.06}
+.material-cinema.cinema-ready .atlas-applications:not(.act-open) #coatingMedia,.material-cinema.cinema-ready .atlas-applications:not(.act-open) #laminationMedia{width:32%;--image-scale:1.06}
+.material-cinema .atlas-caption{transition:opacity .9s ease,translate 1.2s cubic-bezier(.16,1,.3,1);transition-delay:.3s}
+.material-cinema.cinema-ready .atlas-act:not(.act-open) .atlas-caption{opacity:0;translate:0 15px}
+.material-cinema .material-chapter-head>*,.material-cinema .material-bridge>*{transition:opacity .8s ease,translate 1s cubic-bezier(.16,1,.3,1)}
+.material-cinema.cinema-ready .material-chapter-head:not(.is-open)>*,.material-cinema.cinema-ready .material-bridge:not(.is-open)>*{opacity:0;translate:0 18px}
+@media(min-width:761px) and (max-width:1100px){
+ .material-chapter-head{padding-top:58px;padding-bottom:40px;gap:25px}
+ .material-chapter-head h2{font-size:43px}.material-chapter-head>p{font-size:13px}
+ .material-cinema .atlas-applications{height:calc(84.375vw + 80px)}
+ .material-cinema #contactMedia{width:100%;height:56.25vw;border-right:0;border-bottom:3px solid #172026}
+ .material-cinema #coatingMedia,.material-cinema #laminationMedia{width:50%;top:56.25vw;bottom:auto;height:calc(28.125vw + 80px);background:#10191d;border-bottom:0}
+ .material-cinema #coatingMedia{left:0;right:auto;border-right:3px solid #172026}
+ .material-cinema #laminationMedia{right:0}
+ .material-cinema #coatingMedia .atlas-film,.material-cinema #laminationMedia .atlas-film{height:calc(100% - 80px)}
+ .material-cinema #coatingMedia:after,.material-cinema #laminationMedia:after{display:none}
+ .material-cinema #coatingMedia .atlas-caption,.material-cinema #laminationMedia .atlas-caption{color:#eaf0ec;left:25px;right:20px;bottom:15px}
+ .material-cinema #coatingMedia .atlas-caption h3,.material-cinema #laminationMedia .atlas-caption h3{font-size:22px}
+ .material-cinema #coatingMedia .atlas-caption p,.material-cinema #laminationMedia .atlas-caption p{font-size:13px}
+ .material-cinema.cinema-ready .atlas-applications:not(.act-open) #contactMedia{width:100%}
+ .material-cinema.cinema-ready .atlas-applications:not(.act-open) #coatingMedia,.material-cinema.cinema-ready .atlas-applications:not(.act-open) #laminationMedia{width:50%}
+}
+@media(max-width:760px){
+ .material-cinema{--cinema-gutter:24px;scroll-margin-top:0}
+ .material-chapter-head{display:block;padding:49px 24px 31px}
+ .material-chapter-head h2{font-size:39px;line-height:1.28}
+ .material-chapter-head>p{font-size:14px;margin-top:23px;line-height:1.9}
+ .material-cinema .atlas-forms,.material-cinema .atlas-applications{display:flex;flex-direction:column;height:auto;gap:2px;overflow:visible}
+ .material-cinema .atlas-form,.material-cinema #contactMedia,.material-cinema #coatingMedia,.material-cinema #laminationMedia{position:relative;inset:auto;clip-path:none;width:100%!important;height:auto;aspect-ratio:16/9;overflow:visible;border:0;transform:none!important;opacity:1!important;transition:none}
+ .material-cinema .atlas-form{margin:0 0 80px}.material-cinema .application-scene{margin:0 0 88px!important}
+ .material-cinema .atlas-form:after,.material-cinema .application-scene:after{display:none}
+ .material-cinema .atlas-caption,.material-cinema .atlas-resin .atlas-caption,.material-cinema .atlas-membrane .atlas-caption,.material-cinema .application-scene .atlas-caption,.material-cinema #contactMedia .atlas-caption{top:100%;bottom:auto;left:24px;right:22px;padding-top:15px;color:#eaf0ec;translate:none;opacity:1;transition:none}
+ .material-cinema .atlas-caption h3,.material-cinema #contactMedia .atlas-caption h3,.material-cinema #coatingMedia .atlas-caption h3,.material-cinema #laminationMedia .atlas-caption h3{font-size:21px}
+ .material-cinema .atlas-caption p,.material-cinema #coatingMedia .atlas-caption p,.material-cinema #laminationMedia .atlas-caption p{font-size:12px;line-height:1.8;margin-top:5px}
+ .material-cinema #contactMedia .atlas-caption p br{display:none}
+ .material-cinema .atlas-film>img,.material-cinema .atlas-film>video{object-fit:contain!important;padding:0!important;transform:none!important}
+ .material-bridge{display:block;padding:31px 24px 26px;margin-top:5px}
+ .material-bridge h2{font-size:24px;max-width:12em}.material-bridge>p{font-size:12px;margin-top:13px;letter-spacing:.04em}
+ .material-cinema .atlas-applications{padding-top:0;background:#10191d}
+ .material-cinema .atlas-forms{background:#10191d}
+ .material-cinema.cinema-ready .atlas-act:not(.act-open) .atlas-film{opacity:1}
+}
+@media(prefers-reduced-motion:reduce){
+ .material-cinema *{transition:none!important;animation:none!important;translate:none!important;opacity:1}
+ .material-cinema .atlas-film>video{opacity:0}
+ .material-cinema .atlas-film.video-ready>video,.material-cinema .video-ready>.atlas-film>video{opacity:1}
+ .material-cinema #materialCanvas{opacity:0}
+ .material-cinema #membraneMedia.is-interactive.scene-ready>canvas{opacity:1}
+}
+
+/* Keep complete narrated frames and burned-in captions below the fixed header. */
+@media(min-width:761px){
+ .cine-stage{height:auto;aspect-ratio:16/9;min-height:0}
+ .cine-stage>video{object-fit:cover;object-position:center}
+}
+
+
+
+/* Application chapter copy belongs to its film, without a separate text interlude. */
+.material-cinema .material-bridge{position:absolute;inset:0 0 auto;z-index:5;padding:26px var(--cinema-gutter);border:0;margin:0;background:none;pointer-events:none}
+.material-cinema .material-bridge h2{font-size:clamp(19px,1.7vw,27px);color:#142327}
+.material-cinema .material-bridge>p{font-size:12px;color:#34464e}
+.material-cinema .atlas-applications:before{content:"";position:absolute;inset:0 0 auto;height:130px;z-index:4;pointer-events:none;background:linear-gradient(#e7e5de85,transparent)}
+@media(max-width:1100px){.material-cinema .material-bridge>p{display:none}}
+@media(max-width:760px){.material-cinema .material-bridge{padding:15px 24px}.material-cinema .material-bridge h2{font-size:16px;max-width:20em}.material-cinema .atlas-applications:before{height:65px}}
+
+/* Short introductory copy lives on the film; the picture then gets the full frame. */
+.cine.intro-complete .cine-copy,.cine.intro-complete .cine-shade{opacity:0}
+.material-cinema .material-chapter-head{position:absolute;inset:0 0 auto;z-index:5;align-items:flex-start;padding:38px var(--cinema-gutter);pointer-events:none}
+.material-cinema .material-chapter-head h2{font-size:clamp(29px,3vw,47px);line-height:1.27;color:#18292f;max-width:45%}
+.material-cinema .material-chapter-head h2 span{color:#405259}
+.material-cinema .material-chapter-head>p{color:#b7c9cd;font-size:13px;max-width:34%;line-height:1.85;margin:5px 0 0}
+.material-cinema .atlas-forms:before{content:"";position:absolute;inset:0 50% auto 0;height:210px;background:linear-gradient(#e6e4dca6,transparent);z-index:3;pointer-events:none}
+@media(max-width:760px){
+ .cine-copy{position:absolute;inset:21px auto auto 24px;max-width:75%;padding:0;pointer-events:none}
+ .cine-copy .cine-kicker{display:block;font-size:9px;line-height:1.4;margin:0 0 10px;letter-spacing:.06em}
+ .cine-copy h2{font-size:clamp(20px,5.8vw,28px);line-height:1.3;color:#f2f3ed}
+ .cine-copy h2>span{color:#ccd4d4}.cine-copy p:not(.cine-kicker){display:none}
+ .cine-shade{display:block;background:linear-gradient(90deg,#081219b3,transparent 85%)}
+ .cine.is-engaged .cine-copy,.cine.intro-complete .cine-copy{opacity:0}
+ .material-cinema .material-chapter-head{padding:17px 24px}.material-cinema .material-chapter-head h2{font-size:19px;max-width:100%;line-height:1.4}.material-cinema .material-chapter-head h2 br{display:none}.material-cinema .material-chapter-head h2 span{color:inherit}
+ .material-cinema .material-chapter-head>p{display:none}.material-cinema .atlas-forms:before{right:0;height:75px}
+ .material-cinema .atlas-form,.material-cinema .application-scene{margin:0!important;overflow:hidden}
+ .material-cinema .atlas-caption,.material-cinema .atlas-resin .atlas-caption,.material-cinema .atlas-membrane .atlas-caption,.material-cinema .application-scene .atlas-caption,.material-cinema #contactMedia .atlas-caption{top:auto;bottom:15px;padding:0;left:24px;right:24px;color:#18292f}
+ .material-cinema .atlas-membrane .atlas-caption{color:#f1f3ed}
+ .material-cinema .atlas-caption h3,.material-cinema #contactMedia .atlas-caption h3,.material-cinema #coatingMedia .atlas-caption h3,.material-cinema #laminationMedia .atlas-caption h3{font-size:19px;line-height:1.35}
+ .material-cinema .atlas-caption p,.material-cinema #coatingMedia .atlas-caption p,.material-cinema #laminationMedia .atlas-caption p{font-size:11px;line-height:1.5;margin-top:4px}
+ .material-cinema .atlas-form:after,.material-cinema .application-scene:after{display:block;content:"";position:absolute;inset:0;z-index:3;pointer-events:none;background:linear-gradient(0deg,#ebe7dace,transparent 48%)}
+ .material-cinema .atlas-membrane:after{background:linear-gradient(0deg,#07121bc9,transparent 43%)}
+}

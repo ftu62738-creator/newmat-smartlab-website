@@ -1,0 +1,231 @@
+{
+  "sourceRevision": "50a6dbd2513765495a8cfa8b917182f873d6f392",
+  "resourceCount": 32,
+  "totalAssetBytes": 69137724,
+  "assets": [
+    {
+      "path": "site/assets/newmat-sans.woff2",
+      "sourceUrl": "/spark/app/app_17h4cx30bjc/runtime/api/v1/storage/object/bucket_aadk4xgshnkbq/1881389474247703.woff2",
+      "sourcePath": "/spark/app/app_17h4cx30bjc/runtime/api/v1/storage/object/bucket_aadk4xgshnkbq/1881389474247703.woff2",
+      "bytes": 163480,
+      "sha256": "15c1491cbcc9b0bd07d5c200b3ea2adad83e566b40635fe6c7e8faa79cd969ad"
+    },
+    {
+      "path": "site/assets/brand-primary.png",
+      "sourceUrl": "/spark/app/app_17h4cx30bjc/runtime/api/v1/storage/object/bucket_aadk4xgshnkbq/1880563547779192.png",
+      "sourcePath": "/spark/app/app_17h4cx30bjc/runtime/api/v1/storage/object/bucket_aadk4xgshnkbq/1880563547779192.png",
+      "bytes": 23647,
+      "sha256": "80b9383fb506bf826a80c9f1c44f18c54fbf902cafdcb05d5e060bec16f67416"
+    },
+    {
+      "path": "site/assets/reactor-first.webp",
+      "sourceUrl": "/spark/app/app_17h4cx30bjc/runtime/api/v1/storage/object/bucket_aadk4xgshnkbq/1880563598061732.webp",
+      "sourcePath": "/spark/app/app_17h4cx30bjc/runtime/api/v1/storage/object/bucket_aadk4xgshnkbq/1880563598061732.webp",
+      "bytes": 69886,
+      "sha256": "d986b57440c8bfd894c5f8646ed5aef05148497b1b5814d860ccc538d7b8571a"
+    },
+    {
+      "path": "site/assets/experiment-six-refined-60fps.mp4",
+      "sourceUrl": "/spark/app/app_17h4cx30bjc/runtime/api/v1/storage/object/bucket_aadk4xgshnkbq/1881644099068967.mp4",
+      "sourcePath": "/spark/app/app_17h4cx30bjc/runtime/api/v1/storage/object/bucket_aadk4xgshnkbq/1881644099068967.mp4",
+      "bytes": 8096511,
+      "sha256": "7d4a6e36bacf0b0dc3e9f7a598aacba6edefe19c5a4996551f408f1fc3b7b1fc"
+    },
+    {
+      "path": "site/assets/experiment-six-refined-poster.png",
+      "sourceUrl": "/spark/app/app_17h4cx30bjc/runtime/api/v1/storage/object/bucket_aadk4xgshnkbq/1881644116058151.png",
+      "sourcePath": "/spark/app/app_17h4cx30bjc/runtime/api/v1/storage/object/bucket_aadk4xgshnkbq/1881644116058151.png",
+      "bytes": 1024226,
+      "sha256": "4f4458182959110fbc0c2a5e89dc951c33af8b8c8365ff9e3988c720d8f53a99"
+    },
+    {
+      "path": "site/assets/experiment-turn-forward-refined.mp4",
+      "sourceUrl": "/spark/app/app_17h4cx30bjc/runtime/api/v1/storage/object/bucket_aadk4xgshnkbq/1881644101449752.mp4",
+      "sourcePath": "/spark/app/app_17h4cx30bjc/runtime/api/v1/storage/object/bucket_aadk4xgshnkbq/1881644101449752.mp4",
+      "bytes": 4201637,
+      "sha256": "e85909409b341e5134cb684a725281a8325c0ea45e9fbe449d027b279782c6ab"
+    },
+    {
+      "path": "site/assets/experiment-turn-reverse-refined.mp4",
+      "sourceUrl": "/spark/app/app_17h4cx30bjc/runtime/api/v1/storage/object/bucket_aadk4xgshnkbq/1881644109119763.mp4",
+      "sourcePath": "/spark/app/app_17h4cx30bjc/runtime/api/v1/storage/object/bucket_aadk4xgshnkbq/1881644109119763.mp4",
+      "bytes": 4184914,
+      "sha256": "cb32837c2376fee3440bcb1d2974f3596c8db7cee8ff297bedb302210efc1eb7"
+    },
+    {
+      "path": "site/assets/lab-film.mp4",
+      "sourceUrl": "/spark/app/app_17h4cx30bjc/runtime/api/v1/storage/object/bucket_aadk4xgshnkbq/1881376737512471.mp4",
+      "sourcePath": "/spark/app/app_17h4cx30bjc/runtime/api/v1/storage/object/bucket_aadk4xgshnkbq/1881376737512471.mp4",
+      "bytes": 13474213,
+      "sha256": "10a5eaeae4be66c98336fc0e38ad5ef97df3c92dba5d73c06a947869ce15749e"
+    },
+    {
+      "path": "site/assets/lab-film-poster.webp",
+      "sourceUrl": "/spark/app/app_17h4cx30bjc/runtime/api/v1/storage/object/bucket_aadk4xgshnkbq/1881376752913492.webp",
+      "sourcePath": "/spark/app/app_17h4cx30bjc/runtime/api/v1/storage/object/bucket_aadk4xgshnkbq/1881376752913492.webp",
+      "bytes": 68226,
+      "sha256": "d44991f9643b718bd75f5303041de45c436574c223623dd4377915fb4570c9ab"
+    },
+    {
+      "path": "site/assets/onsite-platform-flow-poster.webp",
+      "sourceUrl": "/spark/app/app_17h4cx30bjc/runtime/api/v1/storage/object/bucket_aadk4xgshnkbq/1880564811620392.webp",
+      "sourcePath": "/spark/app/app_17h4cx30bjc/runtime/api/v1/storage/object/bucket_aadk4xgshnkbq/1880564811620392.webp",
+      "bytes": 164216,
+      "sha256": "8ca62a90adfadbf59240e7065195a45371ee1d074003eb5647d318367aff3579"
+    },
+    {
+      "path": "site/assets/onsite-reactor-detail.webp",
+      "sourceUrl": "/spark/app/app_17h4cx30bjc/runtime/api/v1/storage/object/bucket_aadk4xgshnkbq/1880563601195016.webp",
+      "sourcePath": "/spark/app/app_17h4cx30bjc/runtime/api/v1/storage/object/bucket_aadk4xgshnkbq/1880563601195016.webp",
+      "bytes": 284632,
+      "sha256": "6229d49a685dd7bb97bdc1c112ba0e883f62113fbcf3b7a386647f8c9844f3f5"
+    },
+    {
+      "path": "site/assets/onsite-reactor-upright-poster.webp",
+      "sourceUrl": "/spark/app/app_17h4cx30bjc/runtime/api/v1/storage/object/bucket_aadk4xgshnkbq/1880563584086040.webp",
+      "sourcePath": "/spark/app/app_17h4cx30bjc/runtime/api/v1/storage/object/bucket_aadk4xgshnkbq/1880563584086040.webp",
+      "bytes": 81640,
+      "sha256": "367c0c33cfd70f71337ea558855c2c9c2c84b1c6f339f09cfca8406c255f0cc2"
+    },
+    {
+      "path": "site/assets/lab-tour-refined-first.webp",
+      "sourceUrl": "/spark/app/app_17h4cx30bjc/runtime/api/v1/storage/object/bucket_aadk4xgshnkbq/1880563598061748.webp",
+      "sourcePath": "/spark/app/app_17h4cx30bjc/runtime/api/v1/storage/object/bucket_aadk4xgshnkbq/1880563598061748.webp",
+      "bytes": 120528,
+      "sha256": "d0c633532ffad2082888a6fecb7aecbd6028b8e992ab19e41c5bd599160d28af"
+    },
+    {
+      "path": "site/assets/resin-video-first.webp",
+      "sourceUrl": "/spark/app/app_17h4cx30bjc/runtime/api/v1/storage/object/bucket_aadk4xgshnkbq/1880563584083064.webp",
+      "sourcePath": "/spark/app/app_17h4cx30bjc/runtime/api/v1/storage/object/bucket_aadk4xgshnkbq/1880563584083064.webp",
+      "bytes": 58832,
+      "sha256": "2e2e9e72969a8fc86fe8861971294e7dcad96aa44cf94912c20c61f990c52229"
+    },
+    {
+      "path": "site/assets/material-membrane-hero.webp",
+      "sourceUrl": "/spark/app/app_17h4cx30bjc/runtime/api/v1/storage/object/bucket_aadk4xgshnkbq/1880563601193016.webp",
+      "sourcePath": "/spark/app/app_17h4cx30bjc/runtime/api/v1/storage/object/bucket_aadk4xgshnkbq/1880563601193016.webp",
+      "bytes": 226548,
+      "sha256": "d9640402f62728fa56ffae6f36e8ab2377cb3697df4a7c5dcb5ba4625fcb65bb"
+    },
+    {
+      "path": "site/assets/application-contact.webp",
+      "sourceUrl": "/spark/app/app_17h4cx30bjc/runtime/api/v1/storage/object/bucket_aadk4xgshnkbq/1880563598063668.webp",
+      "sourcePath": "/spark/app/app_17h4cx30bjc/runtime/api/v1/storage/object/bucket_aadk4xgshnkbq/1880563598063668.webp",
+      "bytes": 127016,
+      "sha256": "eae09d1fc810c4fdab3b828a8069f7d79a48c16c5c54072440cc620567f6b79a"
+    },
+    {
+      "path": "site/assets/coating-drawdown.webp",
+      "sourceUrl": "/spark/app/app_17h4cx30bjc/runtime/api/v1/storage/object/bucket_aadk4xgshnkbq/1880563584086024.webp",
+      "sourcePath": "/spark/app/app_17h4cx30bjc/runtime/api/v1/storage/object/bucket_aadk4xgshnkbq/1880563584086024.webp",
+      "bytes": 143216,
+      "sha256": "7d799df4024bb297d657f9152d56c94e9fa8a7ab24ec542d61416a94052dbd2f"
+    },
+    {
+      "path": "site/assets/lamination-video-first.webp",
+      "sourceUrl": "/spark/app/app_17h4cx30bjc/runtime/api/v1/storage/object/bucket_aadk4xgshnkbq/1880563601194024.webp",
+      "sourcePath": "/spark/app/app_17h4cx30bjc/runtime/api/v1/storage/object/bucket_aadk4xgshnkbq/1880563601194024.webp",
+      "bytes": 30800,
+      "sha256": "3edf635bca143e4f65cb5f3b475473754c78d9e32e3f43dbf6aa080c95b862c5"
+    },
+    {
+      "path": "site/assets/datacore-film.mp4",
+      "sourceUrl": "/spark/app/app_17h4cx30bjc/runtime/api/v1/storage/object/bucket_aadk4xgshnkbq/1881376770627660.mp4",
+      "sourcePath": "/spark/app/app_17h4cx30bjc/runtime/api/v1/storage/object/bucket_aadk4xgshnkbq/1881376770627660.mp4",
+      "bytes": 11161440,
+      "sha256": "73d015a8edb78dc54e1a6bab10e09515013c2af2660dc565a95f7e43677b9448"
+    },
+    {
+      "path": "site/assets/datacore-film-poster.webp",
+      "sourceUrl": "/spark/app/app_17h4cx30bjc/runtime/api/v1/storage/object/bucket_aadk4xgshnkbq/1881376776664099.webp",
+      "sourcePath": "/spark/app/app_17h4cx30bjc/runtime/api/v1/storage/object/bucket_aadk4xgshnkbq/1881376776664099.webp",
+      "bytes": 30658,
+      "sha256": "95f1cd61cf2f8d87bc10da4314ff95b31a759481c0ad321d58bd38c11b22b59c"
+    },
+    {
+      "path": "site/assets/six-station-atlas.png",
+      "sourceUrl": "/spark/app/app_17h4cx30bjc/runtime/api/v1/storage/object/bucket_aadk4xgshnkbq/1881568730135671.png",
+      "sourcePath": "/spark/app/app_17h4cx30bjc/runtime/api/v1/storage/object/bucket_aadk4xgshnkbq/1881568730135671.png",
+      "bytes": 2371718,
+      "sha256": "39f05c1fc8306be2d5b6ba1e2c50272aa9952079e7d3404ca87f5da12a7bd07c"
+    },
+    {
+      "path": "site/assets/reactor-film.mp4",
+      "sourceUrl": "/spark/app/app_17h4cx30bjc/runtime/api/v1/storage/object/bucket_aadk4xgshnkbq/1880563594254380.mp4",
+      "sourcePath": "/spark/app/app_17h4cx30bjc/runtime/api/v1/storage/object/bucket_aadk4xgshnkbq/1880563594254380.mp4",
+      "bytes": 995765,
+      "sha256": "674541768fa7c8b7f5af8f16ded689eccc78f5ec3f8a7c34aed141b3a681d3cf"
+    },
+    {
+      "path": "site/assets/resin-macro.mp4",
+      "sourceUrl": "/spark/app/app_17h4cx30bjc/runtime/api/v1/storage/object/bucket_aadk4xgshnkbq/1880563607737344.mp4",
+      "sourcePath": "/spark/app/app_17h4cx30bjc/runtime/api/v1/storage/object/bucket_aadk4xgshnkbq/1880563607737344.mp4",
+      "bytes": 474563,
+      "sha256": "def57f515f2aa74b0aa0912398f7ea0cf01076832222ae28a4d9b672f2674a22"
+    },
+    {
+      "path": "site/assets/membrane-film.mp4",
+      "sourceUrl": "/spark/app/app_17h4cx30bjc/runtime/api/v1/storage/object/bucket_aadk4xgshnkbq/1880563604028451.mp4",
+      "sourcePath": "/spark/app/app_17h4cx30bjc/runtime/api/v1/storage/object/bucket_aadk4xgshnkbq/1880563604028451.mp4",
+      "bytes": 934676,
+      "sha256": "f6368749837dd78cfaef28be609dfddbd8cbfd4cc94fc3bf82b55cb0ed75de91"
+    },
+    {
+      "path": "site/assets/contact-film.mp4",
+      "sourceUrl": "/spark/app/app_17h4cx30bjc/runtime/api/v1/storage/object/bucket_aadk4xgshnkbq/1880563594255372.mp4",
+      "sourcePath": "/spark/app/app_17h4cx30bjc/runtime/api/v1/storage/object/bucket_aadk4xgshnkbq/1880563594255372.mp4",
+      "bytes": 689045,
+      "sha256": "aeca3a31bcdd41777328ce8c9a60089d8f773af56e238fa0b6791b959021d849"
+    },
+    {
+      "path": "site/assets/coating-film.mp4",
+      "sourceUrl": "/spark/app/app_17h4cx30bjc/runtime/api/v1/storage/object/bucket_aadk4xgshnkbq/1880563594255404.mp4",
+      "sourcePath": "/spark/app/app_17h4cx30bjc/runtime/api/v1/storage/object/bucket_aadk4xgshnkbq/1880563594255404.mp4",
+      "bytes": 590063,
+      "sha256": "5b6a0b0f9fc1768087b5f86e2574733f349696ce55bc182eb0e7df815b4de7c2"
+    },
+    {
+      "path": "site/assets/lamination-film.mp4",
+      "sourceUrl": "/spark/app/app_17h4cx30bjc/runtime/api/v1/storage/object/bucket_aadk4xgshnkbq/1880563604029443.mp4",
+      "sourcePath": "/spark/app/app_17h4cx30bjc/runtime/api/v1/storage/object/bucket_aadk4xgshnkbq/1880563604029443.mp4",
+      "bytes": 585813,
+      "sha256": "cb2c4d63fd6122f6453f8a79de123cba75a913ec5796762b5fec59a71e5997a7"
+    },
+    {
+      "path": "site/assets/lab-tour-refined.mp4",
+      "sourceUrl": "/spark/app/app_17h4cx30bjc/runtime/api/v1/storage/object/bucket_aadk4xgshnkbq/1880563604029459.mp4",
+      "sourcePath": "/spark/app/app_17h4cx30bjc/runtime/api/v1/storage/object/bucket_aadk4xgshnkbq/1880563604029459.mp4",
+      "bytes": 7084387,
+      "sha256": "17f6dd9ea6b0ab27cea9c63643f631b81ab9342809550819cf502e7c2857eb76"
+    },
+    {
+      "path": "site/assets/onsite-reactor-upright.mp4",
+      "sourceUrl": "/spark/app/app_17h4cx30bjc/runtime/api/v1/storage/object/bucket_aadk4xgshnkbq/1880563605429256.mp4",
+      "sourcePath": "/spark/app/app_17h4cx30bjc/runtime/api/v1/storage/object/bucket_aadk4xgshnkbq/1880563605429256.mp4",
+      "bytes": 1866689,
+      "sha256": "8f985fa11daf45a0294f94bd678a4d535885026189dcfcac66d1179338a823b6"
+    },
+    {
+      "path": "site/assets/onsite-platform-flow.mp4",
+      "sourceUrl": "/spark/app/app_17h4cx30bjc/runtime/api/v1/storage/object/bucket_aadk4xgshnkbq/1880564815870035.mp4",
+      "sourcePath": "/spark/app/app_17h4cx30bjc/runtime/api/v1/storage/object/bucket_aadk4xgshnkbq/1880564815870035.mp4",
+      "bytes": 9728567,
+      "sha256": "b7ee88c1349ff90d1f627c36c12c8283f4d6b82f919778a7958b449e25cf27c9"
+    },
+    {
+      "path": "site/assets/Inter-latin.woff2",
+      "sourceUrl": "/spark/app/app_17h4cx30bjc/runtime/api/v1/storage/object/bucket_aadk4xgshnkbq/1883262819245223.woff2",
+      "sourcePath": "/spark/app/app_17h4cx30bjc/runtime/api/v1/storage/object/bucket_aadk4xgshnkbq/1883262819245223.woff2",
+      "bytes": 56044,
+      "sha256": "ce86061266c6c2f4266f91adb5b354e755cec20a9cb58dc1168789989a13d499"
+    },
+    {
+      "path": "site/assets/Manrope-latin.woff2",
+      "sourceUrl": "/spark/app/app_17h4cx30bjc/runtime/api/v1/storage/object/bucket_aadk4xgshnkbq/1883262824100963.woff2",
+      "sourcePath": "/spark/app/app_17h4cx30bjc/runtime/api/v1/storage/object/bucket_aadk4xgshnkbq/1883262824100963.woff2",
+      "bytes": 24128,
+      "sha256": "9f2c247555605140c2e2824eaf0389ae310775c0cd35eb25ee0960bf462819a0"
+    }
+  ]
+}

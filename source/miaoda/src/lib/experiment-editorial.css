@@ -1,0 +1,108 @@
+/* Editorial hierarchy over the existing film; the scene itself is untouched. */
+#dataLoop .ex-editorial{width:44%;max-width:690px;top:clamp(28px,4.6svh,56px)}
+#dataLoop .ex-eyebrow{gap:12px;margin-bottom:24px;font-size:11px;font-weight:500;letter-spacing:.16em;color:#b9c6c9}
+#dataLoop .ex-eyebrow:before{width:24px;background:#c5ac78}
+#dataLoop .ex-editorial h2{margin:0;font-weight:350;line-height:1.16;letter-spacing:-.045em}
+#dataLoop .ex-editorial h2 .ex-title-intro{display:block;font-size:clamp(30px,2.65vw,48px);color:#aebec4;font-weight:350}
+#dataLoop .ex-editorial h2 .ex-title-main{display:block;margin-top:7px;font-size:clamp(39px,3.7vw,68px);color:#f0f1e9;font-weight:450;white-space:nowrap}
+#dataLoop .ex-title-main strong{font-weight:inherit;color:#ddc698}
+#dataLoop .ex-editorial .ex-premise{margin-top:22px;font-size:clamp(12px,.85vw,14px);line-height:1.85;letter-spacing:.015em;color:#a6b9c3}
+
+/* A chapter label, a clear takeaway, then the supporting facts. */
+#dataLoop .ex-current{top:clamp(310px,45%,445px);width:31%;max-width:430px}
+#dataLoop .ex-copy{display:block;min-height:250px;transition:opacity .18s ease;transform:none}
+#dataLoop .ex-copy:before{display:none}
+#dataLoop .ex-copy:after{inset:-20px -20px -20px -40px}
+#dataLoop .ex-copy h3{display:flex;align-items:center;gap:11px;margin:0 0 17px;font-size:14px;font-weight:500;line-height:1.4;letter-spacing:.13em;color:#ddc698}
+#dataLoop .ex-copy h3:before{content:"";width:3px;height:13px;background:#c5aa74;flex:none}
+#dataLoop .ex-copy p.ex-lead{margin:0;font-size:clamp(23px,1.68vw,31px);font-weight:450;line-height:1.5;letter-spacing:-.025em;color:#eaf0ed}
+#dataLoop .ex-current-body{margin-top:18px;padding-left:15px;border-left:1px solid #aebbc333;max-width:385px}
+#dataLoop .ex-copy p.ex-description{font-size:clamp(13px,.93vw,15px);line-height:1.85;letter-spacing:.01em;color:#a3bac5;max-width:25em}
+#dataLoop #exText strong{font-weight:550;color:#dce7e8}
+#dataLoop .ex-datacore-link{display:flex;width:max-content;min-height:32px;gap:9px;margin:10px 0 0;font-size:12px;font-weight:500;color:#ddc698;text-decoration:none;letter-spacing:.02em}
+#dataLoop .ex-datacore-link:after{content:"";width:20px;height:1px;background:currentColor;opacity:.5;transform-origin:left;transition:transform .25s,opacity .25s}
+#dataLoop .ex-datacore-link:hover:after{transform:scaleX(1.35);opacity:1}
+#dataLoop .ex-datacore-link:focus-visible{outline:1px solid #ddc698;outline-offset:5px;border-radius:1px}
+#dataLoop .ex-datacore-link svg{width:20px;height:20px}
+#dataLoop .ex-current.is-travelling .ex-copy{opacity:.28}
+#dataLoop .ex-current.is-travelling .ex-datacore-link{pointer-events:none}
+
+/* Near-square screens use a quiet horizontal caption below the apparatus. */
+@media(max-aspect-ratio:7/5) and (min-width:601px){
+ #dataLoop .ex-editorial{width:63%;top:30px}
+ #dataLoop .ex-eyebrow{margin-bottom:18px}
+ #dataLoop .ex-editorial h2 .ex-title-intro{font-size:clamp(27px,3.2vw,38px)}
+ #dataLoop .ex-editorial h2 .ex-title-main{font-size:clamp(37px,4.5vw,53px)}
+ #dataLoop .ex-current{top:auto;bottom:112px;width:auto;right:var(--ex-gutter);max-width:none}
+ #dataLoop .ex-copy{min-height:142px;display:grid;grid-template-columns:minmax(235px,.95fr) 1fr;gap:32px;align-items:end}
+ #dataLoop .ex-copy h3{font-size:12px;margin-bottom:10px}
+ #dataLoop .ex-copy p.ex-lead{font-size:clamp(20px,2.5vw,27px);line-height:1.45}
+ #dataLoop .ex-current-body{margin:0 0 3px;max-width:420px}
+ #dataLoop .ex-copy p.ex-description{font-size:12px;line-height:1.8}
+ #dataLoop .ex-datacore-link{font-size:11px;min-height:28px;margin-top:7px}
+}
+
+/* Mobile: reserve a stable caption area; do not let the DataCore link lift it. */
+@media(max-width:600px) and (max-aspect-ratio:7/5){
+ #dataLoop :is(#experimentCycleFilm,.ex-rapid-film){transform:translateY(clamp(-52px,-5svh,-34px)) scale(1.30)}
+ #dataLoop .ex-editorial{top:27px;width:auto;max-width:none}
+ #dataLoop .ex-eyebrow{margin-bottom:16px;font-size:10px}
+ #dataLoop .ex-editorial h2 .ex-title-intro{font-size:25px;line-height:1.2}
+ #dataLoop .ex-editorial h2 .ex-title-main{font-size:clamp(32px,8.4vw,43px);margin-top:5px;line-height:1.22}
+ #dataLoop .ex-current{top:auto;bottom:147px;width:auto;max-width:none}
+ #dataLoop .ex-copy{display:block;min-height:185px}
+ #dataLoop .ex-copy h3{font-size:11px;line-height:1.4;margin-bottom:9px;letter-spacing:.12em;gap:9px}
+ #dataLoop .ex-copy h3:before{height:10px;width:2px}
+ #dataLoop .ex-copy p.ex-lead{font-size:21px;line-height:1.4}
+ #dataLoop .ex-current-body{margin-top:11px;padding-left:12px;max-width:360px}
+ #dataLoop .ex-copy p.ex-description{font-size:12px;line-height:1.75;max-width:28em}
+ #dataLoop .ex-datacore-link{font-size:11px;min-height:30px;margin-top:6px}
+ #dataLoop .ex-datacore-link svg{width:18px;height:18px}
+}
+@media(max-width:600px) and (max-height:740px) and (max-aspect-ratio:7/5){
+ #dataLoop .ex-editorial{top:19px}
+ #dataLoop .ex-eyebrow{margin-bottom:10px}
+ #dataLoop .ex-editorial h2 .ex-title-intro{font-size:22px}
+ #dataLoop .ex-editorial h2 .ex-title-main{font-size:30px}
+ #dataLoop .ex-copy{min-height:165px}
+ #dataLoop .ex-copy p.ex-lead{font-size:18px}
+ #dataLoop .ex-copy p.ex-description{font-size:11px;line-height:1.65}
+ #dataLoop .ex-current-body{margin-top:8px}
+ #dataLoop .ex-copy h3{margin-bottom:7px}
+}
+@media(max-width:600px) and (max-height:650px) and (max-aspect-ratio:7/5){
+ #dataLoop .ex-current{bottom:133px}
+ #dataLoop .ex-copy{min-height:149px}
+ #dataLoop .ex-copy p.ex-lead{font-size:17px}
+ #dataLoop .ex-lead br{display:none}
+ #dataLoop .ex-datacore-link{min-height:26px;margin-top:4px}
+}
+@media(max-height:680px) and (min-aspect-ratio:3/2){
+ #dataLoop .ex-editorial{top:23px}
+ #dataLoop .ex-eyebrow{margin-bottom:14px}
+ #dataLoop .ex-editorial h2 .ex-title-intro{font-size:27px}
+ #dataLoop .ex-editorial h2 .ex-title-main{font-size:40px}
+ #dataLoop .ex-editorial .ex-premise{display:none}
+ #dataLoop .ex-current{top:43%;width:34%;max-width:420px}
+ #dataLoop .ex-copy{min-height:0}
+ #dataLoop .ex-copy h3{margin-bottom:10px;font-size:12px}
+ #dataLoop .ex-copy p.ex-lead{font-size:22px;line-height:1.4}
+ #dataLoop .ex-current-body{margin-top:12px}
+ #dataLoop .ex-copy p.ex-description{font-size:12px;line-height:1.7}
+ #dataLoop .ex-datacore-link{margin-top:6px;min-height:28px}
+}
+@media(max-height:480px) and (min-aspect-ratio:3/2){
+ #dataLoop .ex-editorial h2 .ex-title-intro{font-size:20px}
+ #dataLoop .ex-editorial h2 .ex-title-main{font-size:27px}
+ #dataLoop .ex-current{top:43%;width:41%}
+ #dataLoop .ex-copy h3{font-size:10px;margin-bottom:6px}
+ #dataLoop .ex-copy p.ex-lead{font-size:16px;line-height:1.35}
+ #dataLoop .ex-lead br{display:none}
+ #dataLoop .ex-current-body{margin-top:7px;padding-left:10px}
+ #dataLoop .ex-copy p.ex-description{font-size:10px;line-height:1.5}
+ #dataLoop .ex-datacore-link{font-size:10px;min-height:22px;margin-top:4px}
+}
+@media(max-height:500px) and (max-aspect-ratio:3/2){
+ #dataLoop .ex-stage{height:650px;min-height:650px}
+}
+@media(prefers-reduced-motion:reduce){#dataLoop .ex-current.is-travelling .ex-copy{opacity:1}}
